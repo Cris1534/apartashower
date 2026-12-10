@@ -164,7 +164,7 @@ const fotoOk = f => f && f.startsWith('data:');
 let libres = [], elegido = null;
 
 /* ---- Modo demo: misma lista que Codigo.gs ---- */
-const DEMO_ART = ['Licuadora','Cubrelecho','Plancha de ropa','Juego de vasos','Rayador + Colador + Tabla de picar + Exprimidor de limón','Olleta + Molinillo + Trapos de cocina','Tarro de arroz + Aceitera + Servilletero','Exprimidor de narajan electrico + Utensilios de silicona','Juego de cubiertos + Vasos + Juego de limpiones','Juego de cuchillos + Dispensador de condimentos','Juego de sábanas + Tapete de baño salida','Toallas + Almohada','Cobija + Tapete de la puerta','Olla grande + Jarrón','Dispensador de agua + Canecas de basura','Microondas','Freidora de aire','Juego de ollas'];
+const DEMO_ART = ['Licuadora','Cubrelecho','Plancha de ropa','Juego de vasos','Rayador + Colador + Tabla de picar + Exprimidor de limón','Olleta + Molinillo + Trapos de cocina','Tarro de arroz + Aceitera + Servilletero','Exprimidor de naraja electrico + Utensilios de silicona','Juego de cubiertos + Juego de limpiones','Juego de cuchillos + Dispensador de condimentos','Juego de sábanas + Tapete de baño salida','Toallas + Almohada','Cobija + Tapete de la puerta','Olla grande + Jarrón','Dispensador de agua + Canecas de basura','Microondas','Freidora de aire','Juego de ollas'];
 const demo = DEMO_ART.map((a, i) => ({ id: i + 1, articulo: a, invitado: '', grupo: '' }));
 
 async function apiGet(q = '') {
